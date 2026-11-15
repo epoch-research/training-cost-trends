@@ -12,7 +12,6 @@ on:
         required: true
         options:
           - production
-          - edu-test
         default: production
 
 jobs:
