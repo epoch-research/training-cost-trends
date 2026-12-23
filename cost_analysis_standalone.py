@@ -1592,7 +1592,7 @@ def main(
 
     # Apply inflation adjustment to all cost dataframes
     for method in estimation_methods:
-        cost_dfs[method] = adjust_column_for_inflation(cost_dfs[method], 'Cost', price_index, '2025-06-01')
+        cost_dfs[method] = adjust_column_for_inflation(cost_dfs[method], 'Cost', price_index, '2023-12-01')
 
     # Create cost_dataset_3_estimates.csv with Model + 3 cost columns
     cost_comparison_df = pd.DataFrame()
